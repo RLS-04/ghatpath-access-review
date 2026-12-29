@@ -1,0 +1,7 @@
+Add review report and repository README
+
+Report: count table matching findings.csv, top three risks,
+role-matrix-induced SoD conflicts (SOD-2 Finance Manager, SOD-4
+Refunds Officer), 13 data problems with examples, method and limits.
+README: how to repeat the review and pasted check_findings.py output
+(17 PASS, 0 FAIL).

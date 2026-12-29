@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 4267b264f8028d02ee6ddeac0de69de38004b895 Access Review <access-review@ghatpath.example> 1798530304 +0800	commit (initial): Add task kit: policy, HR data, system exports, templates, checker
+4267b264f8028d02ee6ddeac0de69de38004b895 5cd28501fc58be2dc2d998a5f87b50c0dc0b2ae0 Access Review <access-review@ghatpath.example> 1798530304 +0800	commit: Run the access review: identity map and 48 findings
+5cd28501fc58be2dc2d998a5f87b50c0dc0b2ae0 2206937514bd757bd05eacb77b5bfe67c6dbd070 Access Review <access-review@ghatpath.example> 1798530304 +0800	commit: Add escalation memo for post-exit activity
+2206937514bd757bd05eacb77b5bfe67c6dbd070 652928b1409ad6907e2d9e8cd4f1ef30e4e61877 Access Review <access-review@ghatpath.example> 1798530304 +0800	commit: Add review report and repository README
